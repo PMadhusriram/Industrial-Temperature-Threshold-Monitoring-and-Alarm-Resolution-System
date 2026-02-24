@@ -1,0 +1,2 @@
+# Industrial-Temperature-Threshold-Monitoring-and-Alarm-Resolution-System
+Real-time temperature monitoring system with sustained-condition detection and hysteresis-based recovery. Triggers an alarm when temperature exceeds 30°C for 5 consecutive readings and resolves only after 10 consecutive readings below 27°C, preventing false alarms from transient spikes, noise, and load variations in industrial environments.
